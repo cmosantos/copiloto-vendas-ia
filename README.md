@@ -33,18 +33,6 @@ Você pode abrir o arquivo `index.html` diretamente no navegador.
 
 Também pode usar a extensão Live Server no VS Code para visualizar o projeto localmente.
 
-## Como publicar no GitHub Pages
-
-1. Crie um repositório no GitHub com o nome `copiloto-vendas-ia`.
-2. Envie todos os arquivos deste projeto para o repositório.
-3. Vá em `Settings`.
-4. Clique em `Pages`.
-5. Em `Build and deployment`, selecione:
-   - Source: `Deploy from a branch`
-   - Branch: `main`
-   - Folder: `/root`
-6. Salve e aguarde o GitHub gerar o link público.
-
 ## Estrutura do projeto
 
 ```text
