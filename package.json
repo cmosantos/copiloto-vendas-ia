@@ -1,0 +1,19 @@
+{
+  "name": "copiloto-vendas-ia",
+  "version": "1.0.0",
+  "description": "Copiloto de vendas com IA simulada para atendimento ao cliente.",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Abra o arquivo index.html no navegador ou use Live Server.'"
+  },
+  "keywords": [
+    "ia",
+    "vendas",
+    "atendimento",
+    "customer-service",
+    "javascript",
+    "portfolio"
+  ],
+  "author": "Claudio Santos",
+  "license": "MIT"
+}

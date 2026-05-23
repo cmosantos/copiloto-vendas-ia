@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copiloto de Vendas com IA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">IA aplicada a atendimento e vendas</p>
+        <h1>Copiloto de Vendas com IA</h1>
+        <p class="hero-text">
+          Analise mensagens de clientes, entenda intenção, sentimento e receba uma sugestão de resposta consultiva para melhorar o atendimento.
+        </p>
+      </div>
+      <div class="hero-card">
+        <span class="status-dot"></span>
+        <p>Modo demonstração</p>
+        <strong>IA simulada para portfólio</strong>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <aside class="panel customer-panel">
+        <h2>Perfil do cliente</h2>
+        <label for="customerName">Nome</label>
+        <input id="customerName" type="text" value="Mariana Costa" />
+
+        <label for="segment">Segmento</label>
+        <select id="segment">
+          <option>Pequena empresa</option>
+          <option>Profissional autônomo</option>
+          <option>Empresa média</option>
+          <option>Cliente individual</option>
+        </select>
+
+        <label for="productInterest">Interesse principal</label>
+        <select id="productInterest">
+          <option>CRM de Vendas</option>
+          <option>Automação de Atendimento</option>
+          <option>Plano Premium</option>
+          <option>Consultoria de IA</option>
+        </select>
+
+        <div class="tip-box">
+          <strong>Dica</strong>
+          <p>Use os exemplos ou escreva uma mensagem realista de cliente para testar o copiloto.</p>
+        </div>
+      </aside>
+
+      <section class="panel workspace">
+        <div class="section-header">
+          <div>
+            <h2>Mensagem do cliente</h2>
+            <p>Informe o que o cliente escreveu no atendimento.</p>
+          </div>
+          <button id="clearBtn" class="secondary-btn">Limpar</button>
+        </div>
+
+        <textarea id="customerMessage" rows="8">Olá, achei o plano interessante, mas estou em dúvida se vale o preço. Vocês conseguem explicar melhor os benefícios?</textarea>
+
+        <div class="examples">
+          <button class="example-btn" data-message="Olá, achei o plano interessante, mas estou em dúvida se vale o preço. Vocês conseguem explicar melhor os benefícios?">Dúvida sobre preço</button>
+          <button class="example-btn" data-message="Minha equipe demora muito para responder clientes. Quero saber se a ferramenta ajuda a automatizar o atendimento.">Automação</button>
+          <button class="example-btn" data-message="Estou insatisfeito com o suporte. Já pedi ajuda e ninguém resolveu meu problema.">Reclamação</button>
+          <button class="example-btn" data-message="Quero cancelar meu plano, não estou vendo resultado no momento.">Cancelamento</button>
+        </div>
+
+        <button id="analyzeBtn" class="primary-btn">Analisar atendimento</button>
+      </section>
+
+      <aside class="panel result-panel">
+        <h2>Insights da IA</h2>
+
+        <div class="metric">
+          <span>Intenção</span>
+          <strong id="intent">Aguardando análise</strong>
+        </div>
+
+        <div class="metric">
+          <span>Sentimento</span>
+          <strong id="sentiment">Aguardando análise</strong>
+        </div>
+
+        <div class="metric">
+          <span>Prioridade</span>
+          <strong id="priority">Aguardando análise</strong>
+        </div>
+
+        <div class="metric">
+          <span>Próxima ação</span>
+          <strong id="nextAction">Aguardando análise</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="panel response-panel">
+      <div class="section-header">
+        <div>
+          <h2>Resposta sugerida para o atendente</h2>
+          <p>Use como base e personalize antes de enviar ao cliente.</p>
+        </div>
+        <button id="copyBtn" class="secondary-btn">Copiar resposta</button>
+      </div>
+
+      <div id="response" class="response-box">
+        Clique em “Analisar atendimento” para gerar uma resposta.
+      </div>
+    </section>
+
+    <section class="panel roadmap">
+      <h2>Como este projeto pode evoluir</h2>
+      <div class="cards">
+        <article>
+          <h3>Integração com IA real</h3>
+          <p>Conectar com OpenAI API ou Azure OpenAI para gerar respostas mais naturais.</p>
+        </article>
+        <article>
+          <h3>Automação com n8n</h3>
+          <p>Receber leads por formulário, acionar IA, registrar no CRM e enviar e-mail.</p>
+        </article>
+        <article>
+          <h3>Dashboard comercial</h3>
+          <p>Medir intenção de compra, principais dúvidas, objeções e oportunidades.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Resposta copiada!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
